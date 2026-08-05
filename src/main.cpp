@@ -36,10 +36,10 @@ template <class L>
 static arc::Future<file::PickResult> promptExportLevel(L* level) {
     auto opts = IMPORT_PICK_OPTIONS;
     if constexpr (std::is_same_v<L, GJLevelList>) {
-        opts.defaultPath = std::string(level->m_listName) + ".gmdl";
+        opts.defaultPath = string::utf8ToWide(std::string(level->m_listName) + ".gmdl");
     }
     else {
-        opts.defaultPath = std::string(level->m_levelName) + ".gmd";
+        opts.defaultPath = string::utf8ToWide(std::string(level->m_levelName) + ".gmd");
     }
     return file::pick(file::PickMode::SaveFile, opts);
 }
