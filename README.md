@@ -32,7 +32,7 @@ The porting work was done with AI assistance (Claude Code).
 
 ## Status
 
-Builds on Windows. **Not tested in-game yet**, and other platforms haven't been built. Back up your save before using it.
+Importing `.gmd` files is confirmed working in-game on Windows. Exporting and lists haven't been confirmed yet, and other platforms haven't been built. Back up your save before using it.
 
 ## Building (Windows)
 
