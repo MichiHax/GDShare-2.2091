@@ -4,6 +4,14 @@ Adds buttons to import and export Geometry Dash levels and lists as `.gmd` / `.g
 
 **This is an unofficial port. I did not make GDShare.** It is a fork of [GDShare by HJfod](https://github.com/HJfod/GDShare), updated to build for Geometry Dash 2.2091 and [Geode](https://geode-sdk.org) 6.2.0. Once an official version for 2.2091 is out, [use that instead](https://geode-sdk.org/mods/hjfod.gdshare). Please don't report problems with this port to the original developers.
 
+## Installation
+
+1. Download `hjfod.gdshare.geode` from the [latest release](https://github.com/MichiHax/GDShare-2.2091/releases/latest)
+2. Put it in the `geode/mods` folder inside your Geometry Dash folder
+3. Restart the game
+
+Needs Geometry Dash 2.2091 on Windows, Geode 6.2.0 or newer, and the Node IDs mod.
+
 ## Credits
 
 All credit for the mod goes to its original creators:
