@@ -25,4 +25,11 @@ endif()
 add_subdirectory($ENV{GEODE_SDK} ${CMAKE_CURRENT_BINARY_DIR}/geode)
 
 target_link_libraries(${PROJECT_NAME} geode-sdk)
-setup_geode_mod(${PROJECT_NAME} EXTERNALS geode.node-ids:1.22.0)
+setup_geode_mod(${PROJECT_NAME})
+
+
+# MSVC 14.52 crashes (C1001 in arc's Pollable.hpp) when compiling async tasks
+# on top of Geode's precompiled header, so build without it there
+if (MSVC AND NOT CMAKE_CXX_COMPILER_ID MATCHES "Clang")
+    set_target_properties(${PROJECT_NAME} PROPERTIES DISABLE_PRECOMPILE_HEADERS ON)
+endif()

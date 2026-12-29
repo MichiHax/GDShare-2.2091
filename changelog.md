@@ -1,4 +1,9 @@
 
+## v1.6.1
+ * Support for 2.2091 (Geode v6)
+ * GMD API is now built in, so it no longer needs to be installed separately
+ * Fix crash when exporting a level with an invalid name
+
 ## v1.6.0
  * Allow exporting multiple levels, thanks to @RayDeeUx
  * Allow importing old formats, thanks to @FijiAura
